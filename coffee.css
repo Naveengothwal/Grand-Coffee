@@ -1,0 +1,13 @@
+.header{
+    color: white;
+    background-color: black;
+    float: left;
+}
+.nav{
+    color: white;
+    text-decoration: none;
+}
+.nav a:link{
+    text-decoration: none;
+    color: white;
+}

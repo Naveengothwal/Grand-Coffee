@@ -1,0 +1,439 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Grand Coffee </title>
+    <style>
+    body{
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin: 0px;   
+        }
+    
+    .header{ 
+        color: white;
+        width: 100%;
+        height: 15%;
+        background-color: #252525;
+        display: flex;
+        align-items: center;
+
+    }
+    .logo{
+        font-size: larger;
+        padding-left: 20px;
+        margin-left: 20px;
+    }
+    .nav{
+            margin-left: 45%;
+            
+           
+    }
+    .nav a:link{
+        font-size:22px;
+        text-decoration: none;
+        color: white;
+        padding-right: 25px;
+    }
+    .nav a:hover{
+        color: rgb(238, 58, 58);
+    }
+    .content{
+        height: 550px;
+        background-image: url(https://images.pexels.com/photos/982612/pexels-photo-982612.jpeg?cs=srgb&dl=art-beverage-black-982612.jpg&fm=jpg);
+        background-position:center;
+        background-repeat: no-repeat, ;
+        background-size: cover ;
+    }
+    .coffee_bio{
+        padding-left: 50px;
+        padding-top: 50px;
+        color: white;
+        width: 600px;
+    }
+    
+
+    .out1 {
+        font-size: 30px;
+    }
+    .out1 {
+    width: 100%;
+    float: left;
+    font-size: 30px;
+    height: 80px;
+    color: rgb(245, 207, 158);
+    }
+    .out2 {
+        font-size: 30px;
+    }
+    .out2 {
+    width: 100%;
+    float: left;
+    font-size: xx-large;
+    }
+    .button a:link, a:visited {
+    background-color: #7a1f18;
+    color: white;
+    padding: 15px 25px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    }
+
+    .button a:hover, a:active {
+    background-color: rgb(206, 78, 27);
+    transition-duration: 1s;
+
+    }
+    .bio_data{
+        background-color: white;
+        margin-top: 100px;
+        width: 100%;
+        height: 500px;
+        float: left;
+        display: flex;
+    }
+    .part1{
+        width: 40%;
+        margin-left: 5%;
+        margin-top: 125px;
+    }
+    .part2{
+        width: 45%;
+        margin-left: 5%;
+        align-items: center;
+    }
+    .part2 img{
+        height: 500px;
+        width: 100%
+    }
+    #aboutus{
+    margin-bottom: 20px;
+    width: 100%;
+    float: left;
+    font-size: 40px;
+    color: #f76d37;
+    font-weight: 700;
+    text-transform: uppercase;
+    
+    }
+    .gallery_box{
+        margin-top: 700px;
+    }
+
+    .gallery{
+    font-size: 40px;
+    color: #f76d37;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 5px;
+    }
+    .container{
+        display: grid;
+        grid-template-columns: auto auto auto;
+        padding: 10px;
+    }
+    #box{  
+        height: 250px;
+        width: 400px;
+        margin: 10px 2px;
+
+    }
+    #box img{
+        width: 100%;
+        height:250px;
+
+         
+    }
+    #box img:hover {
+        opacity: 0.5;
+    }
+    .bg_img{
+        background-image: url(https://imgix.bustle.com/rehost/2016/11/10/18b7554b-e000-41e1-9faa-8d21c1f6c2ff.jpg?w=970&h=546&fit=crop&crop=faces&auto=format&q=70);
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 700px;
+        background-attachment: fixed;
+    }
+    
+    .box_h{
+        padding-top: 60px;
+        font-size: 40px;
+        color: white;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 5px;
+
+    }
+    .box_part2{
+        
+        display: grid;
+        grid-template-columns: auto auto auto;
+        padding: 10px;
+        height: 400px ;
+        margin-left: 20px;
+    }
+    #box1{
+        height: 250px;
+        width: 350px;
+        margin-top: 20px;
+        margin-right: 5px ;
+        margin-left: 10px;
+        background-color: #f76d37;
+        text-align: center;
+        padding: 10px;
+        color: white;
+
+
+    }
+    #box1_icon{
+        height: 50px;
+        align-items: center;
+        margin-top: 50px;
+        font-size: x-large;
+        opacity: 0.5;
+    }
+    #box1:hover{
+        opacity: 0.5;
+    }
+    
+    .part4{
+        display: flex;
+        height: 550px;
+        width: 100%;
+        margin-bottom: 10px;
+
+    }
+    .about{
+        display:grid;
+        width: 40%;
+        font-family: Poppins, sans-serif;
+        margin-right: 50px;
+        margin-top: 70px;
+        padding: 60px;
+        background-image: url(https://th.bing.com/th/id/OIP.Re7WHLgpMU2E8obQUJb-TAAAAA?rs=1&pid=ImgDetMain);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .about input{
+
+        font-size: 16px;
+        width: 80%;
+        margin: 15px 0;
+        margin-left: 40px;
+        margin-right: 40px;
+        height: 50px;
+        padding-left: 15px;
+        border: none;
+        outline: 0;
+        background-color: white;
+        color: #030303;
+        border-radius: 40px;
+        
+    }
+    .about input.comment_input {
+        padding: 25px 0 90px 15px;
+    }
+    .send{
+        text-align: center;
+        
+    }
+    .send a:link, a:visited {
+    background-color: rgb(206, 78, 27);
+    border-radius:25px;
+    color: white;
+    padding: 15px 25px;
+    width: 90px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    }
+    
+    .send a:hover, a:active {
+    background-color: rgb(255, 255, 255);
+    border: 2px solid rgb(206, 78, 27);
+    color: rgb(206, 78, 27);
+    transition-duration: 1s;
+
+    }
+
+
+    .con_us{
+        height: 50px;
+        color: rgb(247, 100, 42);
+        width: 350px;
+        margin-right: auto;
+        margin-left: auto;
+        margin-bottom: 20px;  
+        text-align: center;
+        padding-top: 8px;
+    }
+    .part5{
+        border: 2px solid rgb(255, 255, 255);
+        background-color: rgba(27, 27, 27, 0.952);
+        color: white;
+        display: flex;
+        height: 400px;
+        margin-bottom: 30px;
+        padding-left: 30px;
+    }
+    .part5_part{
+        width: 25%;
+        margin-top: 50px;
+        margin-bottom:50px ;
+       
+        padding-left: 30px;
+        padding-right: 10px;
+        padding-top: 30px;
+        float: left;
+        
+
+    }
+    .part5_part p{
+        font-size: 1.2rem;
+        font-weight: 300;
+        
+    }
+    #p1{
+        margin-top: -10px;
+
+    }
+    #p1 a:link{
+        text-decoration: none;
+        color: white;
+        padding-left: 5px;
+    }
+    #p1 a:hover{
+        color: rgb(238, 58, 58);
+        transition-duration: 1s;
+    
+    }
+
+    .footer{
+        margin-bottom: 30px;
+        margin-top: -20px;
+        text-align: center;
+        height: 30px;
+        font-size: 19px;
+        font-weight: 300;
+    }
+    
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+    <div class="header">
+        <div class="logo"><h2>Grand Coffee</h2></div>
+        <div class="nav">
+            <a href="#home" style=" color: rgb(238, 58, 58);">Home</a>
+            <a href="#Manu">Manu</a>
+            <a href="#about">About Us</a>
+            <a href="#cont">Contact Us</a>
+            <a href="#search"><i class="fa-solid fa-magnifying-glass" style="color: #ffffff;"></i></a>
+            </div>
+    </div>
+    <div class="content">
+        <div class="coffee_bio"> 
+        <div class="out1"><h1>Outstanding</h1></div>
+        <div class="out2"><h1>Coffee Shop</h1></div>
+        <p >There are many variations of passages of Lorem Ipsum available,
+         but the majority have suffered alteration in some form, by injected humour.</p>
+        <div class="button"><a href="default.asp" target="_blank">LEARN MORE</a></div>
+        </div>
+
+    </div>
+    <div class="bio_data">
+        <div class="part1"><div id="aboutus">About Us</div>
+        <p style="font-size: 20px;">Full cleaning and housekeeping services for companies and households.<br>Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+            Lorem Ipsum has been the industry's standard dummy text.Lorem Ipsum is simply</p>
+            <br><br><br>
+            <div class="button"><a href="default.asp" target="_blank">READ MORE</a></div>
+
+        </div>
+        <div class="part2"><img  src="https://th.bing.com/th/id/OIP.Re7WHLgpMU2E8obQUJb-TAAAAA?rs=1&pid=ImgDetMain" alt=""></div>
+    </div>
+    <div class="gallery_box"><div class="gallery"> Our Gallery</div> 
+    <p style="text-align: center; font-size: 20px;">Lorem Ipsum is simply dummy text of printing typesetting ststry lorem Ipsum the industry'ndard dummy text ever since of the 1500s, 
+        when an unknown printer took a galley of type and scra make a type specimen book. It has</p>
+    </div>
+    <div class="container">
+        <div id="box"><img src="https://th.bing.com/th/id/R.3c67e53d682589dcb8ce02dd3ac1e20c?rik=LeUqj%2bnBd3%2f0WA&riu=http%3a%2f%2fwallup.net%2fwp-content%2fuploads%2f2017%2f11%2f17%2f239445-coffee-coffee_beans-cup.jpg&ehk=%2bEd%2bhMjaHGMrExklwM9MNbALfkaDNqvDmS67gs%2bf2OA%3d&risl=&pid=ImgRaw&r=0" alt=""></div>
+        <div id="box"><img src="https://images.pexels.com/photos/982612/pexels-photo-982612.jpeg?cs=srgb&dl=art-beverage-black-982612.jpg&fm=jpg" alt=""></div>
+        <div id="box"><img src="https://images.pexels.com/photos/414720/pexels-photo-414720.jpeg?cs=srgb&dl=food-wood-art-414720.jpg&fm=jpg" alt=""></div>
+        <div id="box"><img src="https://th.bing.com/th/id/OIP.Re7WHLgpMU2E8obQUJb-TAAAAA?rs=1&pid=ImgDetMain" alt=""></div>
+        <div id="box"><img src="https://th.bing.com/th/id/R.0842818cce2602351c6f6139595d6663?rik=fgcKugi%2bAT83%2bg&riu=http%3a%2f%2fimages4.fanpop.com%2fimage%2fphotos%2f17700000%2fCup-of-coffee-coffee-17731301-1680-1050.jpg&ehk=fpmIrQS8zWFwUsDGVWIGwbFrh2NwjS1MOw%2fO%2b4cDH6Y%3d&risl=&pid=ImgRaw&r=0" alt=""></div>
+        <div id="box"><img src="https://th.bing.com/th/id/OIP.RLnd8nOKSbhK7-ynu6nGXgHaHa?w=800&h=800&rs=1&pid=ImgDetMain" alt=""></div>
+        <div id="box"><img src="https://th.bing.com/th/id/OIP.EU1W6FEjdXbOycDbU658qQHaG6?w=610&h=569&rs=1&pid=ImgDetMain" alt=""></div>
+        <div id="box"><img src="https://th.bing.com/th/id/OIP.JfkPv8Ksq9CcFtspm6-eKwHaEK?w=276&h=180&c=7&r=0&o=5&pid=1.7" alt=""></div>
+        <div id="box"><img src="https://th.bing.com/th/id/OIP.UVFEqSVVkni_zKDNjjM4_QHaE7?w=260&h=180&c=7&r=0&o=5&pid=1.7" alt=""></div>
+
+
+    </div>
+    <div class="bg_img">
+    <div class="box_part1"><div class="box_h" style="font-size: x-large;"><h1>Services</h1></div> 
+    <p style="text-align: center; font-size: 20px; color: white;">Typesetting industry lorem Ipsum is simply dummy text of the</p>
+    </div>
+    <div class="box_part2">
+        <div id="box1"><div id="box1_icon"><i class="fa-solid fa-beer-mug-empty fa-2xl" style="color: #63E6BE;"></i></i></div>
+        <h1>Original Coffee</h1>
+            <p>Exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea</p>
+    </div>
+        <div id="box1"><div id="box1_icon"><i class="fa-solid fa-mug-hot fa-2xl" style="color: #63E6BE;"></i></div>
+        <h1>20 Coffee Flavors</h1>
+            <p>Exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea</p>
+    </div>
+    <div id="box1"><div id="box1_icon"><i class="fa-solid fa-mug-saucer fa-2xl" style="color: #63E6BE;"></i></i></div>
+    <h1>Pleasant Abient</h1>
+        <p style="font-size: 20px;">Exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea</p>
+</div>
+
+    </div>
+    </div>
+    <div class="con_us"> <h2 style="font-size: 2.8rem;">Contact Us</h2></div>
+        <div class="part4">
+        <div class="about">
+            <input type="Name" placeholder="Name">
+            <input type="email" placeholder="Email">	
+                <input type="text" placeholder="Comment" class="comment_input">	
+           
+                <div class="send" ><a href="default.asp" target="_blank">Send</a></div>
+            </div>
+        <div class="laptop">
+        </div>
+    </div>
+    <div class="part5">
+
+        <div class="part5_part">
+            <h1>About</h1>
+            <p>consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                Ut enim ad minim veniam, quis nostrud exercitation u</p>
+        </div>
+        <div class="part5_part">
+            <h1>Menu</h1>
+            <p>Home</p>
+            <p id="p1">About Us</p>
+            <p id="p1">Gallery</p>
+            <p id="p1"> Services</p>
+            <p id="p1">Contact Us</p>
+        </div>
+        <div class="part5_part">
+            <h1>Useful Link</h1>
+            <p>Adipiscing </p>
+            <p id="p1">Elit, sed do </p>
+            <p id="p1">Eiusmod </p>
+            <p id="p1">Tempor </p>
+            <p id="p1">incididunt</p>
+        </div>
+        <div class="part5_part">
+            <h1>Contact Us</h1>
+            <p id="p1"><i class="fa-solid fa-location-dot fa-2xs"></i> <a href="#loc"> Address : Loram Ipusm</a></p>
+            <p id="p1"><i class="fa-solid fa-phone fa-2xs"></i> <a href="#call"> Call : +01 1234567890</a></p>
+            <p id="p1"><i class="fa-solid fa-envelope fa-2xs"></i> <a href="#mail"> Email : mail@domain.com</a></p>
+
+        </div>
+    </div>
+     
+    <div class="footer"> <p>2045 All Rights Reserved. By HTML Design</p></div>
+</div>
+</body>
+</html>
